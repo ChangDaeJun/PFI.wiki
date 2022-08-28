@@ -24,5 +24,5 @@
 ### 6. 네트워크
 
 ### 7. github
-
+* [협업 방법 - 이슈, PR, wiki](https://github.com/ChangDaeJun/PFI/wiki/github%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85-%EB%B0%A9%EC%95%88)
 ### 8. 기타 기술적 문제
